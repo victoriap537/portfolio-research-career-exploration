@@ -8,6 +8,7 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Overview', link: '/' },
+      { text: 'Plan', link: '/plan' },
       { text: 'What FDEs Do', link: '/fde-overview' },
       { text: 'Job Research', link: '/jobs/' },
       { text: 'Skills', link: '/skills' },
@@ -19,6 +20,7 @@ export default defineConfig({
         text: 'Research',
         items: [
           { text: 'Home', link: '/' },
+          { text: 'Portfolio Plan', link: '/plan' },
           { text: 'What FDEs Do', link: '/fde-overview' },
           { text: 'Job Listings', link: '/jobs/' },
           { text: 'Skills', link: '/skills' },
