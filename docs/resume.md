@@ -1,7 +1,7 @@
 # Résumé Draft (Public Web Version)
 
 **Victoria P.**  
-[GitHub](https://github.com/victoriap537) · [LinkedIn](`[Paste your LinkedIn URL here]`) · [Portfolio Hub](/build-ab)  
+[GitHub](https://github.com/victoriap537) · [LinkedIn](https://www.linkedin.com/in/victoria-pereyra-54b2a7385/) · [Portfolio Hub](/build-ab)  
 *(Private contact details and eligibility documentation withheld from public repository)*
 
 ## Target Role
