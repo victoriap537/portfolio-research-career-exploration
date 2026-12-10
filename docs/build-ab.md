@@ -6,7 +6,7 @@
 * **Portfolio Repository:** (https://github.com/victoriap537/portfolio-research-career-exploration)
 * **T-Shirt Research Repository:** (https://github.com/victoriap537/is117-brand-project)
 * **Group Business Project Repository:** 
-* **Profiles & Résumé:** [GitHub Profile](https://github.com/victoriap537) · [LinkedIn Profile](https://www.linkedin.com/feed/) · [Résumé Draft](/resume)
+* **Profiles & Résumé:** [GitHub Profile](https://github.com/victoriap537) · [LinkedIn Profile](https://www.linkedin.com/in/victoria-pereyra-54b2a7385/) · [Résumé Draft](/resume)
 
 ---
 
