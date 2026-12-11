@@ -12,7 +12,7 @@
 
 ### 2. T-Shirt Research Project *(Finished)*
 * **My Contribution:** Conducted user/product research, documented evidence vs. assumptions, and resolved peer-review issues via linked commits.
-* **Links:** [T-Shirt Repository](https://github.com/victoriap537/is117-brand-project) · [Live Documentation](`[T-Shirt Live URL]`)
+* **Links:** [T-Shirt Repository](https://github.com/victoriap537/is117-brand-project) · [Live Documentation](https://victoriap537.github.io/is117-brand-project/public/)
 
 ### 3. Career Exploration & FDE Portfolio *(Finished / Active)*
 * **My Contribution:** Synthesized real OpenAI and Google FDE postings, designed VitePress architecture, and verified A/B layouts.
