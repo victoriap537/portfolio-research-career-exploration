@@ -16,7 +16,7 @@ layout: page
   <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2.5rem;">
     <a href="/portfolio-research-career-exploration/resume" style="padding: 0.6rem 1.2rem; background: var(--vp-c-brand-1); color: white; border-radius: 6px; text-decoration: none; font-weight: 600;">View Résumé Draft</a>
     <a href="https://github.com/victoriap537" target="_blank" style="padding: 0.6rem 1.2rem; border: 1px solid var(--vp-c-divider); border-radius: 6px; text-decoration: none;">GitHub Profile</a>
-    <a href="[PASTE-LINKEDIN-URL]" target="_blank" style="padding: 0.6rem 1.2rem; border: 1px solid var(--vp-c-divider); border-radius: 6px; text-decoration: none;">LinkedIn Profile</a>
+    <a href="[https://www.linkedin.com/in/victoria-pereyra-54b2a7385/]" target="_blank" style="padding: 0.6rem 1.2rem; border: 1px solid var(--vp-c-divider); border-radius: 6px; text-decoration: none;">LinkedIn Profile</a>
   </div>
 
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem;">
@@ -34,7 +34,7 @@ layout: page
       <h3 style="margin: 0.4rem 0;">T-Shirt Product Research</h3>
       <p style="font-size: 0.92rem;"><strong>My Part:</strong> Full product research, peer-issue resolution, and commit-linked verification.</p>
       <p style="font-size: 0.9rem; margin-top: 0.75rem;">
-        <a href="[TSHIRT-REPO-URL]">Source Code</a> · <a href="[TSHIRT-LIVE-URL]">Live Docs</a>
+        <a href="[https://github.com/victoriap537/is117-brand-project/blob/main/README.md]">Source Code</a> · <a href="[https://victoriap537.github.io/is117-brand-project/public/]">Live Docs</a>
       </p>
     </div>
 
