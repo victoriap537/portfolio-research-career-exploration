@@ -15,7 +15,7 @@
 | Project | Status | My Specific Contribution | Live / Repo Link |
 | :--- | :--- | :--- | :--- |
 | **Forward Deployed Engineer Portfolio** | **Finished** (Core site & Plan) / **In Progress** (Peer review revisions) | Designed information architecture, verified real OpenAI & Google job descriptions, configured VitePress navigation, and ran A/B layout tests. | [Portfolio Repo](https://github.com/victoriap537/portfolio-research-career-exploration) |
-| **T-Shirt Research Project** | **Finished** | Analyzed product requirements, logged peer-review issues, and linked documentation/code fixes to commits. | [T-Shirt Repo](https://github.com/victoriap537/is117-brand-project/blob/main/README.md) | [T-Shirt Website] (https://victoriap537.github.io/is117-brand-project/public/) |
+| **T-Shirt Research Project** | **Finished** | Analyzed product requirements, logged peer-review issues, and linked documentation/code fixes to commits. | [T-Shirt Repo](https://github.com/victoriap537/is117-brand-project/blob/main/README.md)  [T-Shirt Website](https://victoriap537.github.io/is117-brand-project/public/) |
 | **Group Business Project** | **In Progress** | `[Link to Group Repo & Current Version]` |
 
 ### What I Built Myself vs. How AI Helped
