@@ -9,14 +9,13 @@ export default defineConfig({
     nav: [
       { text: 'Overview', link: '/' },
       { text: 'Plan', link: '/plan' },
-      { text: 'Build A/B', link: '/build-ab' }
-      { text: 'Résumé', link: '/resume' }
+      { text: 'Build A/B', link: '/build-ab' },
+      { text: 'Résumé', link: '/resume' },
       { text: 'What FDEs Do', link: '/fde-overview' },
       { text: 'Job Research', link: '/jobs/' },
       { text: 'Skills', link: '/skills' },
       { text: 'Career Path', link: '/career-path' },
       { text: 'Sources', link: '/sources' }
-
     ],
     sidebar: [
       {
@@ -33,7 +32,6 @@ export default defineConfig({
           { text: 'Skills', link: '/skills' },
           { text: 'Internship vs. Full-Time', link: '/career-path' },
           { text: 'Sources & Method', link: '/sources' }
-
         ]
       }
     ],
